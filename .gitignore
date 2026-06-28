@@ -1,0 +1,17 @@
+# Large data files - not pushed to GitHub
+raw_dataset/
+dataset.zip
+dataset/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# Model file (too large for GitHub free tier)
+models/*.h5
+
+# OS files
+.DS_Store
+Thumbs.db
